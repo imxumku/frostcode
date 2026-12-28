@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="FROSTCODE — пространство программирования, технологий, искусственного интеллекта и цифрового творчества.">
+  <title>FROSTCODE — Programming & Technology</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="snow" id="snow"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <div class="top-line">
+    <span>❄ FROSTCODE</span>
+    <span class="beta"><i></i> BETA TEST 0.1</span>
+  </div>
+
+  <header class="header">
+    <a class="logo" href="#home">
+      <span class="logo-icon">F</span>
+      <span>FROST<span class="blue">CODE</span></span>
+    </a>
+
+    <nav id="nav">
+      <a href="#home">Главная</a>
+      <a href="#learn">Обучение</a>
+      <a href="#languages">Языки</a>
+      <a href="#vibe">Вайбкодинг</a>
+      <a href="#developers">Создатели</a>
+    </nav>
+
+    <a href="#learn" class="header-button">Начать <span>↗</span></a>
+    <button class="menu-button" id="menuButton" aria-label="Открыть меню">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-decoration">✳</div>
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="live-dot"></span> DIGITAL KNOWLEDGE PLATFORM</div>
+
+        <h1>
+          ТВОЙ ПУТЬ<br>
+          В <span class="gradient-text">МИР КОДА.</span>
+        </h1>
+
+        <p class="hero-description">
+          Изучай программирование, создавай проекты,
+          осваивай искусственный интеллект и открывай
+          для себя безграничные возможности технологий.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#learn" class="primary-button">Начать обучение <span>↗</span></a>
+          <a href="#about" class="secondary-button">О проекте</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>10+</strong><span>Направлений</span></div>
+          <div><strong>∞</strong><span>Возможностей</span></div>
+          <div><strong>01</strong><span>Точка старта</span></div>
+        </div>
+      </div>
+
+      <div class="terminal reveal">
+        <div class="terminal-head">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <span>frostcode.py</span>
+          <span>● ONLINE</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-comment"># Welcome to FROSTCODE</div>
+          <div><span class="purple">class</span> <span class="green">Developer</span>:</div>
+          <div class="indent"><span class="purple">def</span> <span class="yellow">__init__</span>(self):</div>
+          <div class="indent2">self.future = <span class="orange">"unlimited"</span></div>
+          <div class="indent2">self.skills = []</div>
+          <br>
+          <div class="indent"><span class="purple">def</span> <span class="yellow">learn</span>(self):</div>
+          <div class="indent2"><span class="purple">return</span> <span class="green">"Keep coding."</span></div>
+          <br>
+          <div class="terminal-success">✓ Everything is possible.</div>
+          <div class="terminal-cursor">root@frostcode:~$ <span>▋</span></div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span>
+        <span>↓</span>
+        <span>EST. 2026</span>
+      </div>
+    </section>
+
+    <section class="ticker">
+      <div class="ticker-track">
+        <span>PYTHON ✳ JAVASCRIPT ✳ HTML ✳ CSS ✳ C++ ✳ AI ✳ GITHUB ✳</span>
+        <span>PYTHON ✳ JAVASCRIPT ✳ HTML ✳ CSS ✳ C++ ✳ AI ✳ GITHUB ✳</span>
+      </div>
+    </section>
+
+    <section class="section content-section" id="about">
+      <div class="section-label">01 / ABOUT PROJECT</div>
+      <h2>БОЛЬШЕ, ЧЕМ<br><span class="gradient-text">ПРОСТО КОД.</span></h2>
+      <p class="section-intro">
+        FROSTCODE — образовательное пространство для тех,
+        кто хочет разобраться в программировании и научиться
+        создавать собственные цифровые продукты.
+      </p>
+
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <span class="feature-icon">⌘</span>
+          <h3>Программирование</h3>
+          <p>Основы, синтаксис, алгоритмы и практика на популярных языках.</p>
+          <span class="card-number">01</span>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-icon">◈</span>
+          <h3>Технологии</h3>
+          <p>Сайты, приложения, серверы, инструменты и цифровая среда.</p>
+          <span class="card-number">02</span>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-icon">✳</span>
+          <h3>Искусственный интеллект</h3>
+          <p>ИИ-инструменты, нейросети и современные способы разработки.</p>
+          <span class="card-number">03</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section content-section" id="learn">
+      <div class="section-label">02 / LEARNING CENTER</div>
+      <h2>ОБУЧАЙСЯ.<br><span class="gradient-text">СОЗДАВАЙ.</span></h2>
+      <p class="section-intro">Основные направления, которые помогут освоить цифровой мир с нуля.</p>
+
+      <div class="learning-grid">
+        <a href="#languages" class="learning-card reveal">
+          <span class="learning-icon">⌨</span>
+          <div><h3>Основы программирования</h3><p>Переменные, условия, циклы, функции и алгоритмы.</p></div>
+          <span class="arrow">↗</span>
+        </a>
+        <a href="#languages" class="learning-card reveal">
+          <span class="learning-icon">🌐</span>
+          <div><h3>Создание сайтов</h3><p>HTML, CSS, JavaScript и веб-разработка.</p></div>
+          <span class="arrow">↗</span>
+        </a>
+        <a href="#vibe" class="learning-card reveal">
+          <span class="learning-icon">✦</span>
+          <div><h3>Вайбкодинг</h3><p>Разработка проектов с помощью искусственного интеллекта.</p></div>
+          <span class="arrow">↗</span>
+        </a>
+        <a href="#tools" class="learning-card reveal">
+          <span class="learning-icon">⌘</span>
+          <div><h3>Инструменты разработчика</h3><p>Git, GitHub, VS Code и командная строка.</p></div>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section content-section" id="languages">
+      <div class="section-label">03 / PROGRAMMING LANGUAGES</div>
+      <h2>ЯЗЫКИ <span class="gradient-text">КОДА.</span></h2>
+      <p class="section-intro">Каждый язык решает свои задачи. Выбери направление и начни изучение.</p>
+
+      <div class="language-grid">
+        <article class="language-card reveal">
+          <div class="language-top"><span class="language-symbol python">Py</span><span class="tag">BEGINNER</span></div>
+          <h3>Python</h3><p>Простой и универсальный язык. Автоматизация, приложения, анализ данных и ИИ.</p>
+          <div class="code-preview">print("Hello, world!")</div>
+        </article>
+        <article class="language-card reveal">
+          <div class="language-top"><span class="language-symbol js">JS</span><span class="tag">WEB</span></div>
+          <h3>JavaScript</h3><p>Интерактивность сайтов, веб-приложения и серверная разработка.</p>
+          <div class="code-preview">console.log("Hello!");</div>
+        </article>
+        <article class="language-card reveal">
+          <div class="language-top"><span class="language-symbol html">5</span><span class="tag">WEB</span></div>
+          <h3>HTML</h3><p>Структура веб-страниц: заголовки, текст, изображения и блоки.</p>
+          <div class="code-preview">&lt;h1&gt;Hello!&lt;/h1&gt;</div>
+        </article>
+        <article class="language-card reveal">
+          <div class="language-top"><span class="language-symbol css">#</span><span class="tag">DESIGN</span></div>
+          <h3>CSS</h3><p>Внешний вид сайтов, адаптивность, анимации и эффекты.</p>
+          <div class="code-preview">color: #65aaff;</div>
+        </article>
+        <article class="language-card reveal">
+          <div class="language-top"><span class="language-symbol cpp">C++</span><span class="tag">ADVANCED</span></div>
+          <h3>C++</h3><p>Высокая производительность, системное программирование и игры.</p>
+          <div class="code-preview">cout &lt;&lt; "Hello";</div>
+        </article>
+        <article class="language-card reveal">
+          <div class="language-top"><span class="language-symbol java">J</span><span class="tag">POPULAR</span></div>
+          <h3>Java</h3><p>Приложения, корпоративные системы и Android-разработка.</p>
+          <div class="code-preview">System.out.println();</div>
+        </article>
+        <article class="language-card reveal">
+          <div class="language-top"><span class="language-symbol cs">C#</span><span class="tag">GAMES</span></div>
+          <h3>C#</h3><p>Приложения, платформы .NET и разработка игр на Unity.</p>
+          <div class="code-preview">Console.WriteLine();</div>
+        </article>
+        <article class="language-card reveal">
+          <div class="language-top"><span class="language-symbol sql">SQL</span><span class="tag">DATABASE</span></div>
+          <h3>SQL</h3><p>Работа с базами данных, запросы, таблицы и информация.</p>
+          <div class="code-preview">SELECT * FROM users;</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section content-section" id="vibe">
+      <div class="section-label">04 / AI DEVELOPMENT</div>
+      <div class="vibe-panel reveal">
+        <div class="vibe-content">
+          <span class="vibe-label">THE NEW WAY TO CREATE</span>
+          <h2>ВАЙБКОДИНГ<span class="gradient-text">.</span></h2>
+          <p>
+            Создавай сайты, приложения и проекты, используя
+            искусственный интеллект. Формулируй идеи,
+            проверяй результат и постепенно превращай
+            задумки в работающий продукт.
+          </p>
+          <a href="#tools" class="primary-button">Изучить инструменты ↗</a>
+        </div>
+        <div class="vibe-visual">
+          <div class="ai-orbit orbit-one"></div>
+          <div class="ai-orbit orbit-two"></div>
+          <div class="ai-core">AI</div>
+          <span class="orbit-text">PROMPT</span>
+          <span class="orbit-text second">CREATE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section content-section" id="tools">
+      <div class="section-label">05 / DEVELOPER TOOLS</div>
+      <h2>ИНСТРУМЕНТЫ<br><span class="gradient-text">РАЗРАБОТЧИКА.</span></h2>
+      <div class="tool-grid">
+        <a href="https://code.visualstudio.com/" target="_blank" rel="noopener" class="tool-card reveal"><span>⌘</span><h3>VS Code</h3><p>Редактор кода</p><b>↗</b></a>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="tool-card reveal"><span>◉</span><h3>GitHub</h3><p>Хранение проектов</p><b>↗</b></a>
+        <a href="https://www.python.org/" target="_blank" rel="noopener" class="tool-card reveal"><span>Py</span><h3>Python</h3><p>Язык программирования</p><b>↗</b></a>
+        <a href="https://developer.mozilla.org/ru/" target="_blank" rel="noopener" class="tool-card reveal"><span>MDN</span><h3>MDN Web Docs</h3><p>Документация по вебу</p><b>↗</b></a>
+      </div>
+    </section>
+
+    <section class="section content-section" id="developers">
+      <div class="section-label">06 / PROJECT TEAM</div>
+      <h2>ЗА СОЗДАНИЕМ<br><span class="gradient-text">FROSTCODE.</span></h2>
+      <p class="section-intro">Люди, стоящие за идеей и развитием проекта.</p>
+
+      <div class="creator-card reveal">
+        <div class="creator-avatar">#</div>
+        <div class="creator-info">
+          <span class="creator-role">FOUNDER / DEVELOPER / DESIGNER</span>
+          <h3>#мрачный</h3>
+          <p class="creator-name">Фаткрахманов Радмил Расулович</p>
+          <p class="creator-description">
+            Автор идеи, владелец проекта, разработчик и дизайнер FROSTCODE.
+            Отвечает за концепцию, визуальный стиль, структуру и развитие сайта.
+          </p>
+          <a href="https://t.me/imxumku" target="_blank" rel="noopener" class="telegram-link">Telegram @imxumku ↗</a>
+        </div>
+        <div class="creator-watermark">FC.</div>
+      </div>
+    </section>
+
+    <section class="section content-section" id="updates">
+      <div class="section-label">07 / PROJECT STATUS</div>
+      <div class="status-panel reveal">
+        <div><span class="live-dot"></span> CURRENT PROJECT STATUS</div>
+        <h2>МЫ ЕЩЁ <span class="gradient-text">РАСТЁМ.</span></h2>
+        <p>FROSTCODE находится на этапе бета-тестирования. Материалы, разделы и возможности проекта будут постепенно дополняться.</p>
+        <div class="status-bottom"><span>VERSION 0.1.0</span><span>© 2026 FROSTCODE</span><span>BETA DEVELOPMENT</span></div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="section-label">YOUR NEXT STEP</div>
+      <h2>ИДЕИ СТАНОВЯТСЯ<br><span class="gradient-text">РЕАЛЬНОСТЬЮ.</span></h2>
+      <a href="#learn" class="primary-button">Открыть обучение ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#home"><span class="logo-icon">F</span> FROST<span class="blue">CODE</span></a>
+    <p>Programming. Creativity. Future.</p>
+    <div><a href="#about">О проекте</a><a href="#developers">Создатели</a><a href="https://t.me/imxumku" target="_blank" rel="noopener">Telegram</a></div>
+    <span class="copyright">© 2026 FROSTCODE. ALL RIGHTS RESERVED.</span>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
